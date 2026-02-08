@@ -38,8 +38,16 @@ INSTALLED_APPS = [
     'django.contrib.messages',
     'django.contrib.staticfiles',
     'rest_framework',   #Add Django Rest Framework
-    'posts',            
+    'posts', 
+    'django_extensions',
+    'rest_framework.authtoken'          
 ]
+
+PASSWORD_HASHERS = [ 
+    'django.contrib.auth.hashers.Argon2PasswordHasher', 
+    'django.contrib.auth.hashers.PBKDF2PasswordHasher', 
+    'django.contrib.auth.hashers.BCryptSHA256PasswordHasher', 
+] 
 
 MIDDLEWARE = [
     'django.middleware.security.SecurityMiddleware',
